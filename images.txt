@@ -1,2 +1,2 @@
 #moviepilot-v3 308
-jxxghp/moviepilot-v3:3.2.2
+jxxghp/moviepilot-v3:3.2.15
