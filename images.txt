@@ -1,2 +1,3 @@
 #moviepilot-v3 308
 jxxghp/moviepilot-v3:3.2.15
+cheaperinference/omniroute:latest-web-bun
